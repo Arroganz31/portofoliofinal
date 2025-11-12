@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌐 Portofolio — Destyanto Fatoni Ma'ruf</title>
+  <meta name="description" content="Portofolio resmi Destyanto Fatoni Ma'ruf — Mahasiswa Sistem Informasi Universitas Gunadarma, Web Developer, EO, dan pecinta teknologi.">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: #e0e0e0;
+      background-color: #0b0c10;
+      background-image: radial-gradient(circle at 10% 20%, #0b132b, #1f2833 90%);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      background: rgba(0, 255, 255, 0.08);
+      box-shadow: 0 0 10px #00ffff33;
+      border-bottom: 1px solid #00ffff33;
+      animation: glowHeader 3s infinite alternate;
+    }
+    @keyframes glowHeader {
+      from { box-shadow: 0 0 10px #00ffff33; }
+      to { box-shadow: 0 0 25px #00ffffaa; }
+    }
+
+    header img.logo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 3px solid #00ffff;
+      box-shadow: 0 0 25px #00ffff99;
+      margin-bottom: 15px;
+      animation: floatLogo 4s ease-in-out infinite;
+      transition: transform 0.4s ease;
+    }
+    header img.logo:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #00ffffcc;
+    }
+    @keyframes floatLogo {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    h1 {
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      color: #66fcf1;
+      border-left: 4px solid #00ffff;
+      padding-left: 8px;
+    }
+    nav a {
+      color: #00ffff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #66fcf1;
+      text-shadow: 0 0 8px #00ffff;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 10px #00ffff22;
+      transition: 0.3s;
+    }
+    section:hover {
+      box-shadow: 0 0 25px #00ffff77;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li::before {
+      content: "⚡ ";
+      color: #00ffff;
+    }
+
+    /* Tombol WhatsApp */
+    .whatsapp {
+      display: inline-block;
+      background: #00ff88;
+      color: #000;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 15px #00ff8877;
+      transition: 0.3s;
+    }
+    .whatsapp:hover {
+      background: #00ffaa;
+      box-shadow: 0 0 25px #00ffaa;
+    }
+
+    /* Link Kontak */
+    #contact a {
+      color: #00ffff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    #contact a:hover {
+      color: #66fcf1;
+      text-shadow: 0 0 10px #00ffff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #00ffff33;
+      color: #999;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="Toni.jpg" alt="Foto Destyanto Fatoni Ma'ruf" class="logo">
+    <h1>💠 Destyanto Fatoni Ma'ruf</h1>
+    <p>Mahasiswa Sistem Informasi | 💻 Web Developer | 🎤 Event Organizer</p>
+    <nav>
+      <a href="#about">Tentang</a> |
+      <a href="#skills">Keterampilan</a> |
+      <a href="#projects">Proyek</a> |
+      <a href="#experience">Pengalaman</a> |
+      <a href="#training">Pelatihan</a> |
+      <a href="#hobbies">Hobi</a> |
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>👨‍💼 Tentang Saya</h2>
+      <p>Saya <strong>Destyanto Fatoni Ma’ruf</strong>, mahasiswa <strong>Sistem Informasi</strong> di <strong>Universitas Gunadarma</strong>. Saya memiliki minat yang kuat dalam bidang <em>pengembangan web</em>, <em>desain antarmuka pengguna (UI/UX)</em>, serta <em>manajemen acara</em>.</p>
+      <p>Selama menempuh pendidikan, saya telah memperoleh pengalaman sebagai <strong>Event Organizer</strong> dan <strong>freelancer</strong>, serta mengikuti <strong>magang di PT. Raindra Laju Barakah</strong> dan <strong>PT. Kala Putra Bakti</strong>.</p>
+      <p>Saya memiliki semangat belajar tinggi, mampu bekerja dalam tim, dan berorientasi pada hasil. Saya juga memiliki kemampuan komunikasi yang baik serta terbiasa beradaptasi dengan lingkungan kerja yang dinamis.</p>
+
+      <h3>🪪 Identitas</h3>
+      <p><strong>Tempat, Tanggal Lahir:</strong> Gunungkidul, 31 Desember 2004</p>
+      <p><strong>Alamat:</strong> Kedungpoh, Nglipar, Gunungkidul, Yogyakarta</p>
+      <p><strong>Agama:</strong> Islam</p>
+      <p><strong>Jenis Kelamin:</strong> Laki-laki</p>
+      <p><strong>Pendidikan:</strong> S1 Sistem Informasi, Universitas Gunadarma</p>
+      <p><strong>Kewarganegaraan:</strong> Indonesia</p>
+    </section>
+
+    <section id="skills">
+      <h2>🧠 Keterampilan</h2>
+      <ul>
+        <li>HTML, CSS, Python, dan JavaScript (Dasar)</li>
+        <li>PHP & MySQL (Web App Sederhana)</li>
+        <li>Desain UI/UX menggunakan Figma</li>
+        <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+        <li>Manajemen Acara & Komunikasi Tim</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>🚀 Proyek & Portofolio</h2>
+      <ul>
+        <li>Website Profil & Portofolio (HTML + CSS)</li>
+        <li>Aplikasi Kasir Sederhana Berbasis Web</li>
+        <li>Dokumentasi Sistem Informasi Usaha Mikro</li>
+        <li>Analisis Data Menggunakan Weka</li>
+        <li>Project Freelance Event & EO</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>💼 Pengalaman</h2>
+      <ul>
+        <li><strong>Event Organizer (EO):</strong> Mengatur rundown, vendor, dan dokumentasi acara.</li>
+        <li><strong>Freelance:</strong> Support, Admin, dan pembuat konten travel.</li>
+        <li><strong>Magang:</strong> PT. Raindra Laju Barakah & PT. Kala Putra Bakti.</li>
+      </ul>
+    </section>
+
+    <section id="training">
+      <h2>🎓 Pelatihan</h2>
+      <ul>
+        <li>Pelatihan Dasar Pemrograman (Java & Python)</li>
+        <li>Pelatihan Desain Web Dasar (HTML & CSS)</li>
+        <li>Pelatihan Analisis Data dengan Weka</li>
+        <li>Pelatihan Manajemen Waktu & Soft Skill</li>
+        <li>Pelatihan Dasar Event Management</li>
+      </ul>
+    </section>
+
+    <section id="hobbies">
+      <h2>🎮 Hobi & Minat</h2>
+      <ul>
+        <li>Bermain game strategi & simulasi</li>
+        <li>Menonton film teknologi & aksi</li>
+        <li>Membuat mini project coding</li>
+        <li>Mie ayam lover 🍜</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>📞 Kontak</h2>
+      <p>Email: <a href="mailto:destyanto34@gmail.com">destyanto34@gmail.com</a></p>
+      <p>Telepon: <a href="tel:+6281548680459">0815-4868-0459</a></p>
+      <a class="whatsapp" href="https://wa.me/6281548680459" target="_blank">💬 Hubungi via WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 💠 Destyanto Fatoni Ma'ruf — Portofolio Pribadi Bertema Siber 💾</p>
+  </footer>
+</body>
+</html>
